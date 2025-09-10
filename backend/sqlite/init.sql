@@ -1,0 +1,27 @@
+CREATE TABLE IF NOT EXISTS users
+(
+  id TEXT PRIMARY KEY,
+  username TEXT NOT NULL,
+  email TEXT NOT NULL,
+  password TEXT NOT NULL,
+  avatar TEXT NOT NULL,
+  isEnabled2FA BOOLEAN NOT NULL DEFAULT 0,
+  secretKey2FA VARCHAR(255) DEFAULT NULL,
+  win INT NOT NULL DEFAULT 0,
+  lose INT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS friendships
+(
+  userId TEXT NOT NULL,
+  friendId TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS histories
+(
+  firstPlayerId TEXT NOT NULL,
+  secondPlayerId TEXT NOT NULL,
+  winnerId TEXT NOT NULL,
+  loserId TEXT NOT NULL,
+  gameTime TEXT NOT NULL
+);

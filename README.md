@@ -1,1 +1,1 @@
-# 42CommonCore-FinalProject-ft_transcendence
+# ft_transcendence
